@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.34407.143
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EBill", "EBill\EBill.csproj", "{F7F9CC98-2253-46D0-9F89-51285AC5B57F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F7F9CC98-2253-46D0-9F89-51285AC5B57F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F7F9CC98-2253-46D0-9F89-51285AC5B57F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F7F9CC98-2253-46D0-9F89-51285AC5B57F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F7F9CC98-2253-46D0-9F89-51285AC5B57F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8C970915-693D-45F5-93B4-5946293556F1}
+	EndGlobalSection
+EndGlobal
